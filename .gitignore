@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+.venv/
+~$*
+*.docx
+*.pdf
+*.zip
+提交清单.txt
+使用说明.txt
+GitHub链接.txt
