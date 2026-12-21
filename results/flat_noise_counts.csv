@@ -1,0 +1,4 @@
+﻿operator,false_edge_pixels,valid_pixels,false_edge_percent
+Roberts,8684,64516,13.460226920453842
+Prewitt,3225,64516,4.998759997519995
+Sobel,4498,64516,6.971913943827887
